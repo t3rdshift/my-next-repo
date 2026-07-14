@@ -109,10 +109,11 @@ Pulled from §7. Two of these are safe to defer; **one should be defaulted now**
 
 ## 6. Immediate next steps
 
-1. **Amplify AI Session #5 (Eric T., today):** take the locked 10-block prompt + Skills into the first Amplifier (Strategy + Personal Leverage).
-2. **Write the Defect Report spec sheet** (Phase 0.1) — the direct bridge from locked prompt to something buildable/usable.
-3. **Make the D1 call** (default: capture the audit trail in data, decide display later) before any build starts.
+1. **Fold in Session #5 outcomes:** Amplify AI Session #5 with Eric T. (Fri July 10) took the locked 10-block prompt + Skills into the first Amplifier (Strategy + Personal Leverage). Capture anything from that session that changes a decision here — if nothing conflicts, this roadmap stands as written.
+2. ~~Write the Defect Report spec sheet (Phase 0.1)~~ ✅ **Done** — see `docs/defect-report-spec-sheet.md`, the bridge from locked prompt to buildable/usable.
+3. **Make the D1 call** (default: capture the audit trail in data, decide display later) before any build starts. The spec sheet (§8) already assumes the default — confirm or override.
 4. **Hold the line** on the locked audience and the no-fabrication rule as the engine gets real.
+5. **Next build step:** Phase 0.2 — text-first MVP of the Defect Report.
 
 ---
 
